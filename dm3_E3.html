@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Edad - Página web</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+
+<body>
+
+    <!-- MENÚ -->
+    <ul class="etapas">
+
+        <li class="dropdown">
+            <a href="#">Etapa 1</a>
+            <ul class="etapas_">
+                <li><a href="dm2_E1.html">Dimensión 2</a></li>
+                <li><a href="dm3_E1.html">Dimensión 3</a></li>
+                <li><a href="Ev_E1.html">Evidencia</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">Etapa 2</a>
+            <ul class="etapas_">
+                <li><a href="dm2_E2.html">Dimensión 2</a></li>
+                <li><a href="dm3_E2.html">Dimensión 3</a></li>
+                <li><a href="Ev_E2.html">Evidencia</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">Etapa 3</a>
+            <ul class="etapas_">
+                <li><a href="dm2_E3.html">Dimensión 2</a></li>
+                <li><a href="dm3_E3.html">Dimensión 3</a></li>
+                <li><a href="EV_E3.html">Evidencia</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">Etapa 4</a>
+            <ul class="etapas_">
+                <li><a href="dm2_E4.html">Dimensión 2</a></li>
+                <li><a href="dm3_E4.html">Dimensión 3</a></li>
+                <li><a href="Ev_E4.html">Evidencia</a></li>
+            </ul>
+        </li>
+
+    </ul>
+
+    <!-- CONTENIDO -->
+    <div class="contenedor">
+
+        <h2>Página web de cálculo de edad</h2>
+
+        <form id="formulario">
+
+            <label for="fechaNacimiento">Fecha de nacimiento</label>
+
+            <input type="date" id="fechaNacimiento" required>
+
+            <button type="submit">Calcular</button>
+
+        </form>
+
+        <div class="resultado" id="resultado"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
